@@ -1,0 +1,11 @@
+import express from "express";
+import { seedUsers, register, login } from "../controllers/authController.js";
+
+const router = express.Router();
+
+router.post("/seed", seedUsers);
+router.post("/register", register);
+router.post("/login", login);
+
+export default router;
+
